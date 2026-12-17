@@ -1,0 +1,63 @@
+{
+  "name": "dsh-qoder-workbench-theme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Qoder CN 0.6.9 的四套配色主题（森林、薄荷、蜜蜂、羊皮纸，各含明暗）映射到 DeepSeek Harness 的设计令牌。",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.3 <0.4.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "author": "bigguazi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bigguazi/dsh-qoder-workbench-theme.git"
+  },
+  "homepage": "https://github.com/bigguazi/dsh-qoder-workbench-theme#readme",
+  "bugs": {
+    "url": "https://github.com/bigguazi/dsh-qoder-workbench-theme/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-theme",
+    "theme",
+    "qoder",
+    "palette"
+  ]
+}

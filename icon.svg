@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <!-- Original four-petal palette mark; not the Qoder logo. -->
+  <g transform="rotate(0 18 18)"><path d="M18 17.5C18 10.2 13 5.7 5.7 6.5C5 13.1 9 18 18 17.5Z" fill="#4b6f5a"/></g>
+  <g transform="rotate(90 18 18)"><path d="M18 17.5C18 10.2 13 5.7 5.7 6.5C5 13.1 9 18 18 17.5Z" fill="#4fa98f"/></g>
+  <g transform="rotate(180 18 18)"><path d="M18 17.5C18 10.2 13 5.7 5.7 6.5C5 13.1 9 18 18 17.5Z" fill="#c96442"/></g>
+  <g transform="rotate(270 18 18)"><path d="M18 17.5C18 10.2 13 5.7 5.7 6.5C5 13.1 9 18 18 17.5Z" fill="#e0c65c"/></g>
+  <circle cx="18" cy="18" r="2.2" fill="#fdfdfd"/>
+</svg>

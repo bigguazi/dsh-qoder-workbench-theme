@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "Qoder 工作台配色（0.6.9）",
+    "description": "将 Qoder CN 0.6.9 的森林、薄荷、蜜蜂、羊皮纸四套配色（各含明暗）映射为 DeepSeek Harness 主题令牌。侧边栏「新会话」下方可切换。",
+    "detail": "docs/DETAIL.md"
+  },
+  "description": "Qoder CN 0.6.9 配色主题：森林、薄荷、蜜蜂、羊皮纸四套配色 × 浅/深色，共 132 个 DSH 令牌覆盖。"
+}

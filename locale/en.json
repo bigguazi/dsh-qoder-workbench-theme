@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "Qoder workbench palette (0.6.9)",
+    "description": "Maps Qoder CN 0.6.9's Forest, Mint, Bee and Parchment palettes, each in light and dark, to DeepSeek Harness theme tokens. Switch from the swatches below New Session.",
+    "detail": "docs/DETAIL.md"
+  },
+  "description": "Qoder CN 0.6.9 colour palettes for DSH: Forest, Mint, Bee and Parchment in light and dark, across 132 DSH tokens."
+}
